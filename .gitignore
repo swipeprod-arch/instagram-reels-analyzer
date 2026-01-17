@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.code-workspace
+
+# Данные
+downloads/
+reports/
+*.xlsx
+*.json
+!package.json
+
+# Секреты (НЕ КОММИТИТЬ!)
+config.py
+.env
+*.env
+
+# Временные файлы
+*.log
+*.tmp
+*.temp
+debug_*.html
+encoding_check.txt
+result.txt
+
+# Системные
+.DS_Store
+Thumbs.db
